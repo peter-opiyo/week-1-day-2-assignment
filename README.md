@@ -55,17 +55,17 @@ The pricing page includes:
 
 ## Screenshots
 
-Add your screenshots here before submission.
+### Business Card Page
 
-### Desktop View
+![Business Card Screenshot](screenshots/business-card.png)
 
-![Desktop View Screenshot](screenshots/desktop-view.png)
+### Pricing Page - Desktop View
 
-### Mobile View
+![Pricing Desktop Screenshot](screenshots/pricing-desktop.png)
 
-![Mobile View Screenshot](screenshots/mobile-view.png)
+### Pricing Page - Mobile View
 
-## Live Website
+![Pricing Mobile Screenshot](screenshots/pricing-mobile.png)
 
 Add your GitHub Pages live link here after deployment.
 
